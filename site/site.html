@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sol</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+            font-family: Arial, sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .container {
+            background: rgba(0,0,0,0.6);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background-color: #ff9800;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #e68900;
+        }
+
+        img {
+            max-height: 300px;
+            object-fit: cover;
+            box-shadow: 0 0 15px rgba(255,255,0,0.6);
+        }
+
+        .list-group-item {
+            background: transparent;
+            color: white;
+            border: 1px solid #ffffff33;
+        }
+
+        .table {
+            color: white;
+        }
+
+        .table thead {
+            background-color: #ff9800;
+        }
+
+        .form-control {
+            background-color: #ffffff10;
+            border: 1px solid #ffffff50;
+            color: white;
+        }
+
+        .form-control:focus {
+            background-color: #ffffff20;
+            color: white;
+            border-color: #ff9800;
+            box-shadow: none;
+        }
+
+        .btn-success {
+            background-color: #4caf50;
+            border: none;
+        }
+
+        .btn-success:hover {
+            background-color: #3d8b40;
+        }
+
+        /* Modo Claro */
+        .light-mode {
+            background: #f4f4f4;
+            color: #222;
+        }
+
+        .light-mode .container {
+            background: rgba(255,255,255,0.95);
+            color: #222;
+        }
+
+        .light-mode .list-group-item {
+            color: #222;
+            border-color: #ccc;
+        }
+
+        .light-mode .table {
+            color: #222;
+        }
+
+        .light-mode .form-control {
+            background: white;
+            color: #222;
+            border: 1px solid #ccc;
+        }
+
+        .light-mode .navbar {
+            background-color: #e9ecef !important;
+        }
+
+        .light-mode .navbar-brand,
+        .light-mode .nav-link {
+            color: #222 !important;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">☀ Sol</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#lista">Lista</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tabela">Planetas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+
+            <!-- Botão de Tema -->
+            <button id="themeBtn" class="btn btn-outline-light ms-3">
+                🌙 Modo Escuro
+            </button>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+
+    <div class="text-center mb-4">
+        <h1>Bem-vindo à minha página</h1>
+    </div>
+
+    <div class="row align-items-center mb-5" id="sobre">
+        <div class="col-md-6">
+            <h2>Sobre</h2>
+
+            <p>
+                O Sol é uma estrela de sequência principal (anã amarela)
+                com cerca de 4,5 bilhões de anos.
+            </p>
+
+            <!-- Conteúdo oculto -->
+            <div id="maisTexto" style="display:none;">
+                <p>
+                    O Sol contém mais de 99% da massa do Sistema Solar e é
+                    composto principalmente por hidrogênio e hélio.
+                    Sua energia é produzida através de fusão nuclear em seu núcleo,
+                    liberando luz e calor que tornam a vida possível na Terra.
+                </p>
+            </div>
+
+            <button id="verMaisBtn" class="btn btn-primary mb-3">
+                Ver mais
+            </button>
+
+            <br>
+
+            <a href="https://pt.wikipedia.org/wiki/Sol"
+               target="_blank"
+               class="btn btn-primary">
+                Ir para o Wikipedia
+            </a>
+        </div>
+
+        <div class="col-md-6 text-center">
+            <img src="imagen.jpg" class="img-fluid rounded" alt="Imagem do Sol">
+        </div>
+    </div>
+
+    <h2 id="lista">Lista de itens</h2>
+
+    <ul class="list-group mb-5">
+        <li class="list-group-item">Estrela 1</li>
+        <li class="list-group-item">Estrela 2</li>
+        <li class="list-group-item">Estrela 3</li>
+        <li class="list-group-item">Estrela 4</li>
+        <li class="list-group-item">Estrela 5</li>
+    </ul>
+
+    <h2 id="tabela">Tabela de Planetas</h2>
+
+    <div class="table-responsive mb-5">
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Terra</th>
+                    <th>Marte</th>
+                    <th>Saturno</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Planeta rochoso</td>
+                    <td>Possui satélites</td>
+                    <td>Planeta gasoso</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 id="contato">Contato</h2>
+
+    <form>
+        <div class="mb-3">
+            <label>Nome:</label>
+            <input type="text" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label>E-mail:</label>
+            <input type="email" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label>Mensagem:</label>
+            <textarea class="form-control" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success">
+            Enviar
+        </button>
+    </form>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript -->
+<script>
+    // Modo Claro/Escuro
+    const themeBtn = document.getElementById("themeBtn");
+
+    themeBtn.addEventListener("click", () => {
+        document.body.classList.toggle("light-mode");
+
+        if (document.body.classList.contains("light-mode")) {
+            themeBtn.innerHTML = "☀️ Modo Claro";
+            themeBtn.classList.remove("btn-outline-light");
+            themeBtn.classList.add("btn-outline-dark");
+        } else {
+            themeBtn.innerHTML = "🌙 Modo Escuro";
+            themeBtn.classList.remove("btn-outline-dark");
+            themeBtn.classList.add("btn-outline-light");
+        }
+    });
+
+    // Ver Mais / Ver Menos
+    const verMaisBtn = document.getElementById("verMaisBtn");
+    const maisTexto = document.getElementById("maisTexto");
+
+    verMaisBtn.addEventListener("click", () => {
+        if (maisTexto.style.display === "none") {
+            maisTexto.style.display = "block";
+            verMaisBtn.textContent = "Ver menos";
+        } else {
+            maisTexto.style.display = "none";
+            verMaisBtn.textContent = "Ver mais";
+        }
+    });
+</script>
+
+</body>
+</html>
+
